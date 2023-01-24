@@ -1,9 +1,10 @@
 ```ini
 # PlayStation2 Basic Bootloader config file
 # configurations:
-EJECT_TRAY = 
-OSDHISTORY_READ = 
+EJECT_TRAY = 1
+OSDHISTORY_READ = 1
 KEY_READ_WAIT_TIME = 4000
+SKIP_PS2LOGO = 1
 LK_AUTO_E1 = 
 LK_AUTO_E2 = 
 LK_AUTO_E3 = 
